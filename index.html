@@ -169,7 +169,7 @@
 
     /* 🖨️ Tampilan Struk Cetak */
   @media print {
-* {
+- {
     font-family: monospace !important; /* ✅ Font A */
     font-size: 11px !important;
     line-height: 1.1 !important; /* ✅ Jarak mepet */
@@ -274,6 +274,7 @@ button {
 <body>
   <div class="container">
     <!-- HEADER CETAK -->
+    <!-- HEADER CETAK -->
        <div class="print-header">
        <img src="./tirtapanguripan.png" alt="Logo PAMSIMAS" class="logo-pamsimas" />
        <h3><strong>PAMSIMAS TIRTA PANGURIPAN</strong></h3>
@@ -372,6 +373,7 @@ button {
     <button id="btnPrint" onclick="printPage()">🖨️ CETAK</button>
     <button id="installBtn">Install APK</button>
     <button id="btnLogout" onclick="logout()">EXIT</button>
+    <button id="installBtn" style="display:none; background:#06b6d4; margin-top:10px;"> 📲 Pasang Aplikasi
 
     <div class="print-footer">
       <p>----------------------------------------</p>
@@ -411,7 +413,7 @@ window.addEventListener("popstate", function () {
     if (localStorage.getItem("logged_in") !== "true") {
     window.location.href = "login.html";
    }
-// 🔐 Auto Logout 10 Menit
+// 🔐 Auto Logout 2 Menit
 const autoLogoutMinutes = 10;
 const maxInactiveTime = autoLogoutMinutes * 60 * 1000;
 
